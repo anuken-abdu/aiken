@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>АЙКЕН — фан-сайт</title>
+<title>АЙКЕН — досье на одного человека</title>
 <meta name="description" content="Семь комнат про одного человека: досье, цитаты, 16 декабря, суши и мясо, страхи и кабриолет.">
 <meta name="theme-color" content="#ff5fa2">
 
 <!-- ═══ ПРЕВЬЮ ССЫЛКИ В WHATSAPP / TELEGRAM / INSTAGRAM ═══
-     ВАЖНО: если домен сменится — замени 2002.kz
+     ВАЖНО: если домен сменится — замени www.2002.kz
      во ВСЕХ строках ниже. Ссылки обязаны быть полными (https://...),
      относительные пути мессенджеры не читают.                    -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="АЙКЕН">
 <meta property="og:locale" content="ru_RU">
-<meta property="og:url" content="https://2002.kz/">
+<meta property="og:url" content="https://www.2002.kz/">
 <meta property="og:title" content="АЙКЕН — досье на одного человека">
 <meta property="og:description" content="Семь комнат: досье, цитаты, 16 декабря, суши и мясо, страхи и кабриолет.">
-<meta property="og:image" content="https://2002.kz/banner.jpg">
-<meta property="og:image:secure_url" content="https://2002.kz/banner.jpg">
+<meta property="og:image" content="https://www.2002.kz/banner.jpg">
+<meta property="og:image:secure_url" content="https://www.2002.kz/banner.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -27,9 +27,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="АЙКЕН — досье на одного человека">
 <meta name="twitter:description" content="Семь комнат: досье, цитаты, 16 декабря, суши и мясо, страхи и кабриолет.">
-<meta name="twitter:image" content="https://2002.kz/banner.jpg">
+<meta name="twitter:image" content="https://www.2002.kz/banner.jpg">
 
-<link rel="canonical" href="https://2002.kz/">
+<link rel="canonical" href="https://www.2002.kz/">
 
 <!--
 ╔═══════════════════════════════════════════════════════════════════╗
@@ -76,6 +76,7 @@ img,video{display:block;max-width:100%}
 button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 :focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:8px}
 .wrap{width:min(1160px,92vw);margin:0 auto}
+@media(min-width:1400px){.wrap{width:min(1360px,90vw)}}
 .eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase}
 
 .page{position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;
@@ -162,7 +163,7 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
   background:rgba(16,12,15,.94);border:1px solid rgba(255,255,255,.14);color:#fff;
   padding:6px 10px;border-radius:8px;opacity:0;pointer-events:none;transition:.22s}
 .tab:hover .tip{opacity:1;transform:translateX(-50%) translateY(0)}
-@media(max-width:560px){.tab{width:34px;height:34px;border-radius:10px}.tab svg{width:17px;height:17px}.hud .arw{display:none}.tab .tip{display:none}}
+@media(max-width:560px){.tab{width:34px;height:34px;border-radius:10px}.tab svg{width:17px;height:17px}.hud .arw{width:30px;height:30px}.tab .tip{display:none}}
 
 .snd{position:fixed;right:16px;top:16px;z-index:95;width:44px;height:44px;border-radius:50%;
   display:grid;place-items:center;background:rgba(16,12,15,.75);backdrop-filter:blur(14px);
@@ -204,12 +205,13 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 .round-vid .ph{background:repeating-linear-gradient(45deg,#ffe6f2 0 12px,#ffdcec 12px 24px);border-color:rgba(224,97,155,.5);color:#b56b8f}
 .ring{position:absolute;z-index:2;width:calc(min(72vw,54dvh) + 46px);aspect-ratio:1;border-radius:50%;
   border:2px dashed rgba(255,95,162,.42);animation:spin 26s linear infinite}
-.ring.r2{width:calc(min(72vw,54dvh) + 84px);border-style:dotted;border-color:rgba(255,138,61,.32);animation-duration:40s;animation-direction:reverse}
+.ring.r2{width:calc(min(72vw,54dvh) + 84px);border-style:dashed;border-color:rgba(255,138,61,.32);animation-duration:40s;animation-direction:reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
 .orbit{position:absolute;z-index:3;width:calc(min(72vw,54dvh) + 46px);aspect-ratio:1;animation:spin 18s linear infinite}
 .orbit span{position:absolute;top:-14px;left:50%;transform:translateX(-50%);font-size:26px;
   filter:drop-shadow(0 4px 8px rgba(224,97,155,.3))}
-.round-ears{position:absolute;z-index:4;top:calc(50% - min(36vw,27dvh) - 30px);display:flex;gap:min(30vw,22dvh)}
+.rv-wrap{position:relative;z-index:3}
+.round-ears{position:absolute;z-index:4;top:-24px;left:0;right:0;display:flex;justify-content:space-between;padding:0 14%;pointer-events:none}
 .round-ears i{width:0;height:0;border-left:18px solid transparent;border-right:18px solid transparent;border-bottom:30px solid #fff}
 #p1 .in1{position:relative;display:flex;flex-direction:column;align-items:center;gap:20px;padding:10px 0 40px}
 #p1 .sky{position:absolute;inset:0;overflow:hidden;pointer-events:none}
@@ -345,9 +347,8 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 .menu{margin:34px auto 0;width:min(780px,92vw)}
 .mrow{display:flex;align-items:baseline;gap:14px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.08);transition:padding-left .3s}
 .mrow:hover{padding-left:10px}
-.mrow .jp{font-size:11px;letter-spacing:.26em;color:#ff2e88;min-width:56px;font-family:'JetBrains Mono',monospace}
 .mrow .nm{font-family:'Unbounded',sans-serif;font-weight:500;font-size:clamp(17px,4vw,22px);white-space:nowrap}
-.mrow .ln{flex:1;border-bottom:1px dotted rgba(255,255,255,.22);transform:translateY(-5px)}
+.mrow .ln{flex:1;border-bottom:1px solid rgba(255,255,255,.14);transform:translateY(-5px)}
 .mrow .ds{font-size:13px;color:#a08e95;text-align:right;max-width:40%;line-height:1.55;font-weight:300}
 @media(max-width:620px){.mrow{flex-wrap:wrap;gap:6px}.mrow .ln{display:none}.mrow .ds{max-width:100%;text-align:left;width:100%;margin-top:4px}}
 
@@ -377,7 +378,7 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 .scale{padding:36px 0 40px}
 .frow{display:grid;grid-template-columns:44px 1fr 96px;gap:18px;align-items:center;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.08)}
 @media(max-width:640px){.frow{grid-template-columns:38px 1fr}.frow .meter{grid-column:2;margin-top:4px;justify-content:flex-start}}
-.frow .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,212,0,.1);border:1px solid rgba(255,212,0,.25);font-size:20px}
+.frow .ico{width:44px;height:44px;display:grid;place-items:center;font-size:28px}
 .frow .nm{font-family:'Unbounded',sans-serif;font-weight:500;font-size:clamp(16px,4vw,21px)}
 .frow .sub{font-size:12.5px;color:#a8a48e;margin-top:5px;font-weight:300;line-height:1.5}
 .meter{display:flex;gap:4px;justify-content:flex-end}
@@ -416,8 +417,7 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 .car p{margin-top:14px;color:#a49bc0;font-size:14px;line-height:1.7;font-weight:300}
 .rules{padding:40px 0 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 @media(max-width:760px){.rules{grid-template-columns:1fr}}
-.rule{padding:24px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09)}
-.rule .n{font-family:'JetBrains Mono',monospace;font-size:11px;color:#ffb27a;letter-spacing:.16em;margin-bottom:12px}
+.rule{padding:24px;border-radius:16px;border-left:3px solid #ffb27a;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09)}
 .rule p{font-size:14.5px;line-height:1.7;color:#c9c2dc;font-weight:300}
 .finale{text-align:center;padding:56px 0 30px}
 .finale h3{font-family:'Unbounded',sans-serif;font-weight:300;font-size:clamp(22px,5.4vw,40px);line-height:1.2;letter-spacing:-.02em;max-width:20ch;margin:0 auto}
@@ -448,9 +448,11 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
     <p class="eyebrow">досье на одного человека</p>
     <div class="ring"></div><div class="ring r2"></div>
     <div class="orbit"><span>💗</span></div>
-    <div class="round-ears"><i></i><i></i></div>
-    <div class="round-vid">
-      <div class="slot" style="height:100%"><video class="v-main" data-src="assets/video-1-hello.mp4" loop playsinline preload="none" muted></video></div>
+    <div class="rv-wrap">
+      <div class="round-ears"><i></i><i></i></div>
+      <div class="round-vid">
+        <div class="slot" style="height:100%"><video class="v-main" data-src="assets/video-1-hello.mp4" loop playsinline preload="none" muted></video></div>
+      </div>
     </div>
     <h1>Айкен</h1>
     <p class="sub">Семь комнат про одного человека: факты, цитаты, 16 декабря, еда, страхи и машины.</p>
@@ -489,7 +491,7 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
   <div class="in2"><div class="wrap dossier">
     <div class="card-photo rise">
       <div class="slot" style="height:100%"><img src="assets/photo-2-dossier.jpg" alt="Айкен" onerror="phFail(this,'photo-2-dossier.jpg')"></div>
-      <p class="tagline">объект наблюдения · подтверждено очевидцами</p>
+      <p class="tagline">объект наблюдения, подтверждено очевидцами</p>
     </div>
     <div>
       <p class="eyebrow rise">краткая сводка</p>
@@ -550,12 +552,12 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
       <div class="bd-num rise">16</div>
       <div class="bd-side r rise"><span class="k">месяц</span><span class="v">декабрь</span><span class="k" style="margin-top:12px">статус</span><span class="v">главная дата</span></div>
     </div>
-    <p class="bd-strip rise">Единственная причина любить декабрь</p>
+    <p class="bd-strip rise" id="bdStrip">Единственная причина любить декабрь</p>
     <div class="bd-grid">
-      <div class="tile t-mint rise"><div class="big" id="cd">—</div><p class="cap2">дней до следующего дня рождения</p></div>
+      <div class="tile t-mint rise"><div class="big" id="cd">—</div><p class="cap2" id="cdCap">дней до следующего дня рождения</p></div>
       <div class="tile t-sun rise"><div class="big" id="alive">—</div><p class="cap2">дней она делает мир громче</p></div>
       <div class="tile photo rise"><div class="slot"><img src="assets/photo-4-birthday.jpg" alt="Айкен" onerror="phFail(this,'photo-4-birthday.jpg')"></div></div>
-      <div class="tile t-sky rise"><div class="big" id="age">—</div><p class="cap2">лет исполнится в этом декабре</p></div>
+      <div class="tile t-sky rise"><div class="big" id="age">—</div><p class="cap2" id="ageCap">лет исполнится в этом декабре</p></div>
       <div class="tile t-berry rise"><div class="big">♐</div><p class="cap2">стрелец: прямая, честная, не сидит на месте</p></div>
     </div>
     <div class="bd-cake">
@@ -570,18 +572,18 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
   <div class="hero">
     <div class="slot"><video class="v-blur" data-src="assets/video-5-food.mp4" loop playsinline preload="none" muted aria-hidden="true"></video><video class="v-main" data-src="assets/video-5-food.mp4" loop playsinline preload="none" muted></video></div>
     <div class="veil"></div>
-    <div class="cap"><span class="eyebrow">свежая рыба · открытый огонь</span><h2>Суши и мясо</h2></div>
+    <div class="cap"><span class="eyebrow">свежая рыба и открытый огонь</span><h2>Суши и мясо</h2></div>
   <div class="scroll-cue"><span>листай вниз</span><i></i></div>
   </div>
   <div class="izakaya">
     <i class="lantern"></i><i class="lantern"></i><i class="lantern"></i>
     <span class="kana">меню, проверенное годами</span>
     <div class="menu">
-      <div class="mrow"><span class="jp">01</span><span class="nm">Сяке маки</span><span class="ln"></span><span class="ds">Первое, что она находит в меню. Всегда.</span></div>
-      <div class="mrow"><span class="jp">02</span><span class="nm">Филадельфия</span><span class="ln"></span><span class="ds">Проверенная классика, без экспериментов.</span></div>
-      <div class="mrow"><span class="jp">03</span><span class="nm">Мясо на углях</span><span class="ln"></span><span class="ds">Средней прожарки. Спорить бесполезно.</span></div>
-      <div class="mrow"><span class="jp">04</span><span class="nm">Гёдза</span><span class="ln"></span><span class="ds">Берём одну порцию на двоих и заказываем вторую.</span></div>
-      <div class="mrow"><span class="jp">05</span><span class="nm">Стейк навынос</span><span class="ln"></span><span class="ds">Заказать, а не готовить. Кухня — не её территория.</span></div>
+      <div class="mrow"><span class="nm">Сяке маки</span><span class="ln"></span><span class="ds">Первое, что она находит в меню. Всегда.</span></div>
+      <div class="mrow"><span class="nm">Филадельфия</span><span class="ln"></span><span class="ds">Проверенная классика, без экспериментов.</span></div>
+      <div class="mrow"><span class="nm">Мясо на углях</span><span class="ln"></span><span class="ds">Средней прожарки. Спорить бесполезно.</span></div>
+      <div class="mrow"><span class="nm">Гёдза</span><span class="ln"></span><span class="ds">Берём одну порцию на двоих и заказываем вторую.</span></div>
+      <div class="mrow"><span class="nm">Стейк навынос</span><span class="ln"></span><span class="ds">Заказать, а не готовить. Кухня — не её территория.</span></div>
     </div>
   </div>
 </section>
@@ -649,13 +651,13 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
       </div>
     </div>
     <div class="cars">
-      <div class="car rise"><div class="mk">BMW</div><div class="tag">задний привод · характер</div><p>Для тех, кто чувствует машину. Отзывается на каждое движение и не прощает лени — как раз её темп.</p></div>
-      <div class="car rise"><div class="mk">Mercedes</div><div class="tag">комфорт · статус</div><p>Когда хочется, чтобы дорога была мягкой, а вечер — длинным. Второй пункт в списке, но спор до сих пор не закрыт.</p></div>
+      <div class="car rise"><div class="mk">BMW</div><div class="tag">задний привод и характер</div><p>Для тех, кто чувствует машину. Отзывается на каждое движение и не прощает лени — как раз её темп.</p></div>
+      <div class="car rise"><div class="mk">Mercedes</div><div class="tag">комфорт и статус</div><p>Когда хочется, чтобы дорога была мягкой, а вечер — длинным. Второй пункт в списке, но спор до сих пор не закрыт.</p></div>
     </div>
     <div class="rules">
-      <div class="rule rise"><p class="n">ПРАВИЛО 01</p><p>Музыку выбирает водитель. Обсуждению не подлежит.</p></div>
-      <div class="rule rise"><p class="n">ПРАВИЛО 02</p><p>Если крыша складывается — она сложена. Даже если +12.</p></div>
-      <div class="rule rise"><p class="n">ПРАВИЛО 03</p><p>Дорога всегда длиннее, чем нужно. Это не ошибка навигатора.</p></div>
+      <div class="rule rise"><p>Музыку выбирает водитель. Обсуждению не подлежит.</p></div>
+      <div class="rule rise"><p>Если крыша складывается — она сложена. Даже если +12.</p></div>
+      <div class="rule rise"><p>Дорога всегда длиннее, чем нужно. Это не ошибка навигатора.</p></div>
     </div>
     <div class="finale">
       <h3 class="rise">Вот такая Айкен. Семь комнат — и это ещё не всё.</h3>
@@ -805,7 +807,6 @@ vids.forEach(v=>{
 
 function unlock(){
   if(unlocked)return; unlocked=true;
-  [...vids,...blurs].forEach(v=>{if(!v.src&&v.dataset.src){v.src=v.dataset.src;v.load()}});
   hud.classList.add('on'); sndBtn.classList.add('on'); syncVideo();
 }
 addEventListener('pointerdown',unlock,{once:true});
@@ -814,8 +815,17 @@ function fade(v,to,ms){
   const from=v.volume,t0=performance.now();
   (function s(t){const k=Math.min(1,(t-t0)/ms);v.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k<1)requestAnimationFrame(s)})(t0);
 }
+/* видео грузятся только для текущей страницы и следующей, а не все сразу */
+function arm(p,full){
+  if(!p)return;
+  p.querySelectorAll('video[data-src]').forEach(v=>{
+    if(!v.getAttribute('src')){v.preload=full?'auto':'metadata';v.src=v.dataset.src;v.load()}
+    else if(full&&v.preload!=='auto')v.preload='auto';
+  });
+}
 function syncVideo(){
   if(!unlocked)return;
+  arm(pages[cur],true); arm(pages[cur+1],false);
   vids.forEach(v=>{
     const b=partner(v);
     if(v.closest('.page')===pages[cur]){
@@ -861,6 +871,14 @@ function counters(){
   document.getElementById('cd').textContent=d===0?'🎉':d;
   document.getElementById('alive').textContent=Math.floor((n-BORN)/864e5).toLocaleString('ru-RU');
   document.getElementById('age').textContent=bd.getFullYear()-2002;
+  const isBd=d===0;
+  document.getElementById('ageCap').textContent=isBd?'лет исполнилось сегодня':(bd.getFullYear()>n.getFullYear()?'лет исполнится в следующем декабре':'лет исполнится в этом декабре');
+  document.getElementById('cdCap').textContent=isBd?'сегодня её день рождения':'дней до следующего дня рождения';
+  if(isBd&&!document.body.classList.contains('bday')){
+    document.body.classList.add('bday');
+    document.getElementById('bdStrip').textContent='С днём рождения, Айкен!';
+    const gp=document.querySelector('#gate p'); if(gp) gp.textContent='Сегодня 16 декабря. Сегодня её день.';
+  }
 }
 counters(); setInterval(counters,36e5);
 
@@ -880,7 +898,7 @@ function burst(n,x,y,spread){
 (function cfLoop(){
   requestAnimationFrame(cfLoop);
   if(cur!==3||rm){if(bits.length)bits=[];return}
-  if(bits.length<70) burst(1);
+  if(bits.length<(document.body.classList.contains('bday')?160:70)) burst(1);
   cc.clearRect(0,0,cf.width,cf.height);
   bits=bits.filter(b=>{
     b.vy+=.055; b.x+=b.vx; b.y+=b.vy; b.r+=b.vr;
